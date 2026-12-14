@@ -6,7 +6,3 @@ export interface ShortUrl {
   updatedAt: Date;
   accessCount: number;
 }
-
-export interface RequestInput{ 
-    url: string 
-}
