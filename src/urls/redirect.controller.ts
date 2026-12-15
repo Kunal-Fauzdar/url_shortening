@@ -9,7 +9,7 @@ export class RedirectController {
     // and the target can still be changed with PUT /shorten/:shortCode.
     @Get(':shortCode')
     @Redirect()
-    redirect(@Param('shortCode') shortCode: string) {
-        return { url: this.urlsService.visit(shortCode) };
+    async redirect(@Param('shortCode') shortCode: string) {
+        return { url: await this.urlsService.visit(shortCode) };
     }
 }
